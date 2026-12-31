@@ -1,0 +1,9 @@
+commandsPostDeploy:
+  - id: 64d0234d-e0e7-44b6-8f86-c416a0bbf970
+    label: Load Handover items reference data
+    type: data
+    command: ""
+    parameters:
+      sfdmuProject: HandoverItemRefDate
+    runOnlyOnceByOrg: true
+    context: process-deployment-only
