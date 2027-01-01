@@ -1,0 +1,4 @@
+targetUsername: test-tz07rtqzfrwa@example.com
+instanceUrl: https://test.salesforce.com
+mergeTargets:
+  - preprod
